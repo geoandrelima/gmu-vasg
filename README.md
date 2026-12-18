@@ -44,6 +44,8 @@ If you use the data, please cite the dataset for the site you used:
 
 > de Lima, A., Cardona, D., Miesse, T. W., Shahabi, A., Tahvildari, N., Ferreira, C. (2025). Nature-based climate resilience through shoreline transformation: Whittaker Creek, VA, USA (2023-2024). HydroShare. https://doi.org/10.4211/hs.ad353492d58a47fd8b4a07d4bd686e33
 
-## Funding and disclaimer
+## Funding
 
-This work was prepared by Celso Ferreira, Andre de Lima and Tyler Miesse using Federal funds under award NA18OAR4170083, Virginia Sea Grant College Program Projects R/72155Y and R/77877B, from the National Oceanic and Atmospheric Administration's (NOAA) National Sea Grant College Program, U.S. Department of Commerce. The statements, findings, conclusions, and recommendations are those of the author(s) and do not necessarily reflect the views of Virginia Sea Grant, NOAA, or the U.S. Department of Commerce.
+Shoreline Transformational Adaptation: Forward Looking Nature Based Climate Resilience
+
+Grant: NA18OAR4170083, Project R/72155Y and 77877B
